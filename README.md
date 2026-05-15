@@ -48,7 +48,7 @@ car-price-prediction-ml/
 - **Rows:** 15,411 car listings
 - **Features:** 13 (brand, model, vehicle age, km driven, fuel type, seller type, transmission, mileage, engine, max power, seats)
 - **Target:** `selling_price` (in ₹)
-- **No missing values**
+
 
 ---
 
